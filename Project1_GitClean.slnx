@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Project1_GitClean/Project1_GitClean.vcxproj" Id="d032f7ba-bd99-45d4-adf9-82487988b05e" />
+</Solution>
